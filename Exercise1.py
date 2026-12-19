@@ -1,6 +1,6 @@
 print("Hello mate, how have you been doing? I hope you're great...") #print is used to set a message on the screen
 print("So, what's your name?")
-print()
+print() #This empty print is used to skip lines
 name = input("My name is: ") #variable
 print(f"So you're called {name}, what a wonderfull name!")
 print()
